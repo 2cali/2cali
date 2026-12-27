@@ -1,16 +1,14 @@
-## Hi there 👋
+# 2cali studios
 
-<!--
-**2cali/2cali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent game studio building physics-driven strategy and structural simulation games for Web & PC.
 
-Here are some ideas to get you started:
+### In Development
+* **Last House: Kronos** — 2D structural defense & counter-engineering game powered by real-time rigid-body physics, Euler buckling mechanics, and active electromagnetic/winch contraptions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Core Stack
+`TypeScript` · `PixiJS (WebGL)` · `Rapier2D (WASM)` · `Vite` · `Web Audio API`
+
+### Links
+* Studio: [2cali.com](https://2cali.com)
+* Project: [lasthousekronos.com](https://lasthousekronos.com)
+* Contact: [contact@2cali.com](mailto:contact@2cali.com)
